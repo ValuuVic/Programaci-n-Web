@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentacion Bootstrap</title>
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <!-- Personalización de Bootstrap -->
+    <link rel="stylesheet" href="proyectos.css">
+</head>
+<body>
+    <!-- Barra de navegacion -->
+    <nav class="navbar navbar-expand-md bg-primary-subtle border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="tarea.html">Ana Valeria Vicente</a>
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Mostrar menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="tarea.html">Hoja de vida</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="proyectos.html">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="documentacion.html">Documentación</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container mt-4">
+        <div class="bg-primary-subtle text-center rounded-4 py-5 px-3">
+            <h1 class="display-4 fw-bold">Documentacion Bootstrap</h1>
+            <p class="lead mb-4">Material de consulta para primer parcial</p>
+            <a href="#indice" class="btn btn-primary">Ver indice</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="indice" class="mb-4 p-4 text-center" >
+            <h2 class="fw-semibold">Contenido de la pagina:</h2>
+            <ul>
+                <a href="#integracion" class="btn btn-primary m-2">Integracion</a>
+                <a href="#breakpoints" class="btn btn-primary m-2">Breakpoints</a>
+                <a href="#rejilla" class="btn btn-primary m-2">Rejilla</a>
+                <a href="#componentes" class="btn btn-primary m-2">Componentes</a>
+                <a href="#Errores_Silencios" class="btn btn-primary m-2">Errores y silencios</a>
+            </ul>
+        </section>
+
+        <section id="integracion" class="mb-4 p-4">
+            <h2 class="fw-bold mb-3">Integración de Bootstrap</h2>
+            <p>
+                Bootstrap puede integrarse en un proyecto web por medio de enlaces CDN 
+                (Content Delivery Network), los cuales nos permiten utilizar sus estilos 
+                y funcionalidades sin tener que descargar archivos manualmente.
+            </p>
+            <h3 class="h5 fw-bold mt-4">Bootstrap CSS</h3>
+            <p>
+                Esta línea se coloca dentro de la etiqueta 
+                <code>&lt;head&gt;</code> del documento HTML lo que hace es cargar los estilos principales de Bootstrap, 
+                permitiendo utilizar clases como container, row, btn, card, etc.
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+            </code></pre>
+            <h3 class="h5 fw-bold mt-4">Bootstrap JavaScript Bundle</h3>
+            <p>
+                Esta línea se coloca antes de cerrar la etiqueta 
+                <code>&lt;/body&gt;</code> permite utilizar componentes interactivos de Bootstrap como 
+                el menu de navegación y otros elementos que requieran JavaScript.
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"&gt; &lt;/script&gt;
+            </code></pre>
+            <p>
+                Use bootstrap mediante CDN para poder utilizar estilos y componentes 
+                en mi pagina de proyectos. Al principio me confundia con su funcionalidad
+                pero luego entendi que CSS controla la apariencia de la pagina
+                y JavaScript permite que se pueda interactuar con la misma
+            </p>
+            <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+            </section>
+
+            <section id="breakpoints" class="mb-4 p-4">
+            <h2 class="fw-bold mb-3">
+                Breakpoints de Bootstrap
+            </h2>
+            <p>
+                Los breakpoints permiten adaptar la distribucion de los elementos de la pagina
+                dependiendo del tamaño de pantalla.
+            </p>
+            <table class="table table-bordered table-striped">
+                <thead class="table-primary">
+                    <tr>
+                        <th>Breakpoint</th>
+                        <th>Prefijo</th>
+                        <th>Tamaño mínimo</th>
+                        <th>Uso común</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Extra pequeño</td>
+                        <td>Ninguno</td>
+                        <td>Menor a 576px</td>
+                        <td>Celulares pequeños</td>
+                    </tr>
+                    <tr>
+                        <td>Small</td>
+                        <td>sm</td>
+                        <td>576px</td>
+                        <td>Celulares grandes</td>
+                    </tr>
+                    <tr>
+                        <td>Medium</td>
+                        <td>md</td>
+                        <td>768px</td>
+                        <td>Tablets</td>
+                    </tr>
+                    <tr>
+                        <td>Large</td>
+                        <td>lg</td>
+                        <td>992px</td>
+                        <td>Laptops</td>
+                    </tr>
+                    <tr>
+                        <td>Extra Large</td>
+                        <td>xl</td>
+                        <td>1200px</td>
+                        <td>Monitores</td>
+                    </tr>
+                    <tr>
+                        <td>Extra Extra Large</td>
+                        <td>xxl</td>
+                        <td>1400px</td>
+                        <td>Pantallas grandes</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                en la pagina de proyectos utilicé los breakpoints md y lg mediante
+                la clase col-12 col-md-6 col-lg-4 eso permite que las tarjetas
+                cambien su distribución según el ancho de pantalla
+            </p>
+            <a href="#top" class="btn btn-primary">Volver arriba</a>
+        </section>
+
+        <section id="rejilla" class="mb-4 p-4">
+            <h2 class="fw-bold mb-3">Rejilla por Bootstrap</h2>
+            <p>
+                Permite organizar los elementos de una pagina usando filas y columnas. Esta basado en un sistema
+                de 12 columnas que permite crear diseños responsivos adaptados a pantallas de diferentes tamaños
+            </p>
+            <h3 class="h5 fw-bold mt-4">Container</h3>
+            <p>
+                La clase <code>container</code> funciona como el contenedor principal
+                del contenido. Ajusta automáticamente el ancho dependiendo del tamaño
+                de pantalla
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;div class="container"&gt; 
+                    Contenido de la página 
+                &lt;/div&gt;
+            </code></pre>
+            <h3 class="h5 fw-bold mt-4">Row</h3>
+            <p>
+                La clase <code>row</code> crea una fila dentro del sistema de rejilla
+                dentro de ella se pondran todas las columnas que dividirán el espacio
+                disponible
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;div class="row"&gt;
+                    Columnas
+                &lt;/div&gt;
+            </code></pre>
+            <h3 class="h5 fw-bold mt-4">
+                Columnas y prefijos
+            </h3>
+            <p>
+                Las columnas utilizan prefijos que indican desde qué tamaño de pantalla
+                se aplica una distribución específica
+            </p>
+            <ul>
+                <li>
+                    <code>col</code>: columna sin breakpoint específico.
+                </li>
+                <li>
+                    <code>col-sm</code>: pantallas pequeñas.
+                </li>
+                <li>
+                    <code>col-md</code>: pantallas medianas.
+                </li>
+                <li>
+                    <code>col-lg</code>: pantallas grandes.
+                </li>
+                <li>
+                    <code>col-xl</code>: pantallas extra grandes.
+                </li>
+                <li>
+                    <code>col-xxl</code>: pantallas muy grandes.
+                </li>
+            </ul>
+            <p>
+                En mi pagina de proyectos utilicé la combinación:
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+                    Tarjeta del proyecto
+                &lt;/div&gt;
+            </code></pre>
+            <h4 class="h6 fw-bold mt-4">Como deberia funcionar segun el ancho de la pantalla</h4>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Tamaño</th>
+                            <th>Clase aplicada</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Celular</td>
+                            <td>col-12</td>
+                            <td>Cada tarjeta ocupa las 12 columna entonces se muestra una tarjeta por fila</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tablet</td>
+                            <td>col-md-6</td>
+                            <td>Cada tarjeta ocupa 6 columnas entonces se muestran dos tarjetas por fila</td>
+                        </tr>
+                        <tr>
+                            <td>Computadora</td>
+                            <td>col-lg-4</td>
+                            <td>Cada tarjeta ocupa 4 columnas entonces se muestran tres tarjetas por fila</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+        </section>
+        <section id="componentes" class="mb-4 p-4">
+            <h2 class="fw-bold mb-3">
+                Componentes de Bootstrap
+            </h2>
+
+            <p>
+                Bootstrap incluye componentes y utilidades que permiten crear
+                interfaces web responsivas utilizando clases prediseñadas, algunos de estos 
+                componentes son:
+            </p>
+            <div class="d-flex justify-content-center flex-wrap">
+                <a href="#navbar" class="btn btn-primary m-2">Navbar con toggler</a>
+                <a href="#boton" class="btn btn-primary m-2">Buton</a>
+                <a href="#tarjeta" class="btn btn-primary m-2">Tarjeta</a>
+                <a href="#insignia" class="btn btn-primary m-2">Insignias</a>
+                <a href="#formulario" class="btn btn-primary m-2">Formulario</a>
+                <a href="#ratio" class="btn btn-primary m-2">Ratio</a>
+                <a href="#grid" class="btn btn-primary m-2">Grid System</a>
+                <a href="#flexbox" class="btn btn-primary m-2">Flexbox</a>
+                <a href="#spacing" class="btn btn-primary m-2">Spacing</a>
+                <a href="#typography" class="btn btn-primary m-2">Typography</a>
+            </div>
+            <section id="navbar" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Navbar + Toggler</h3>
+                <p>
+                    El componente <code>navbar</code> permite crear una barra de navegación
+                    para organizar enlaces dentro de una página web. Bootstrap incluye un
+                    sistema responsive donde el menú cambia a un botón desplegable mediante
+                    el componente <code>navbar-toggler</code>.
+                </p>
+                <h4 class="h5 fw-bold mt-4">Navbar</h4>
+                <p>
+                    La clase <code>navbar</code> crea la estructura principal de la barra
+                    de navegación
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;nav class="navbar"&gt;
+                        Contenido de navegación
+                    &lt;/nav&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Navbar expand</h4>
+                <p>
+                    La clase <code>navbar-expand-md</code> indica desde que tamaño de
+                    pantalla el menu estara expandido, en pantallas menores aparecerá
+                    el botón toggler
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;nav class="navbar navbar-expand-md"&gt; &lt;/nav&gt;
+                    </code></pre>
+                <h4 class="h5 fw-bold mt-4">Navbar Toggler</h4>
+                <p>
+                    El <code>navbar-toggler</code> crea el boton que permite abrir y cerrar
+                    el menu en dispositivos pequeños
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"&gt;
+                        &lt;span class="navbar-toggler-icon"&gt;
+                        &lt;/span&gt;
+                    &lt;/button&gt;
+                </code></pre>
+                <h3 class="h5 fw-bold mt-4">
+                    Ejemplo utilizado en mi proyecto
+                </h3>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;nav class="navbar navbar-expand-md bg-primary-subtle"&gt;
+                        &lt;a class="navbar-brand"&gt;
+                                Ana Valeria Vicente
+                        &lt;/a&gt;
+                    &lt;/nav&gt;
+                </code></pre>
+                <p>
+                    Utilice el nav para navegar entre las tres paginas, la del cv, la de proyectos y esta de documentacion
+                </p>
+                <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+            </section>
+            <section id="boton" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Boton</h3>
+                <p>
+                    Los botones de Bootstrap permiten crear elementos interactivos con
+                    estilos prediseñados
+                </p>
+                <h4 class="h5 fw-bold mt-4">Clase principal</h4>
+                <p>
+                    La clase <code>btn</code> crea la estructura base de un botón y las
+                    clases como <code>btn-primary</code> agregan diferentes estilos.
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;a class="btn btn-primary"&gt;
+                        Ver proyecto
+                    &lt;/a&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Variaciones:</h4>
+                <ul>
+                    <li><code>btn-primary</code>: botón principal.</li>
+                    <li><code>btn-secondary</code>: botón secundario</li>
+                    <li><code>btn-success</code>: botón de confirmación.</li>
+                    <li><code>btn-danger</code>: botón de acción peligrosa.</li>
+                </ul>
+                <h4 class="h5 fw-bold mt-4">Ejemplo de boton</h4>
+                <a class="btn btn-primary mt-auto">ejemplo</a>
+                <h4 class="h5 fw-bold mt-4">Ejemplo utilizado en mi proyecto</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;a href="#" class="btn btn-primary mt-auto"&gt;
+                        Ver detalle
+                    &lt;/a&gt;
+                </code></pre>
+                <p>Los utilice tanto en la pagina de proyectos como en esta pagina para navegar dentro de ella</p>
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+            </section>
+            <section id="tarjeta" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Tarjeta (Card)</h3>
+                <p>
+                    Las tarjetas permiten organizar información relacionada dentro de un
+                    bloque visual
+                </p>
+                <h4 class="h5 fw-bold mt-4">Estructura básica</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;div class="card"&gt;
+                        &lt;div class="card-body"&gt;
+                            Contenido
+                        &lt;/div&gt;
+                    &lt;/div&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Ejemplo visual</h4>
+                <article class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            Ejemplo
+                        </div>
+                </article>
+                <h4 class="h5 fw-bold mt-4">Ejemplo utilizado en mi proyecto</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;article class="card h-100 shadow-sm"&gt;
+                        &lt;div class="card-body"&gt;
+                            Proyecto
+                        &lt;/div&gt;
+                    &lt;/article&gt;
+                </code></pre>
+                <p>yo las utilice para organizar de mejor manera los proyectos en mi pagina de proyectos</p>
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+                </section>
+                <section id="insignia" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Insignia (Badge)</h3>
+                <p>
+                    Las insignias o <code>badge</code> permiten mostrar etiquetas pequeñas
+                    dentro de una pagina
+                </p>
+                <h4 class="h5 fw-bold mt-4">Clase principal</h4>
+                <p>
+                    La clase <code>badge</code> crea la estructura de la insignia y las
+                    clases <code>text-bg</code> permiten definir su apariencia.
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;span class="badge text-bg-primary"&gt;
+                        Bootstrap
+                    &lt;/span&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Ejemplo de uso</h4>
+                <span class="badge text-bg-primary">
+                    HTML
+                </span>
+                <span class="badge text-bg-secondary">
+                    Bootstrap
+                </span><br>
+                <p>
+                    en mi caso no lo utilice en la pagina de proyectos pero podria agregarse para que se muestren 
+                    las tecnologias utilizadas en el proyecto
+                </p>
+                <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+            </section>
+            <section id="formulario" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Formulario</h3>
+                <p>
+                    Los formularios de Bootstrap permiten crear campos de entrada de datos con
+                    estilos prediseñados para capturar información
+                </p>
+                <h4 class="h5 fw-bold mt-4">Etiquetas e inputs</h4>
+                <p>
+                    La clase <code>form-label</code> permite dar formato a las etiquetas
+                    y <code>form-control</code> aplica estilos a los campos de entrada.
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;label class="form-label"&gt;
+                        Nombre
+                    &lt;/label&gt;
+                    &lt;input class="form-control" type="text"&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Clases principales</h4>
+                <ul>
+                    <li><code>form-label</code>: estilo para etiquetas.</li>
+                    <li><code>form-control</code>: estilo para inputs.</li>
+                    <li><code>form-select</code>: estilo para listas desplegables.</li>
+                </ul>
+                <h4 class="h5 fw-bold mt-4">Ejemplo</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;label class="form-label"&gt;
+                        Ejemplo
+                    &lt;/label&gt;
+                    &lt;input class="form-control" type="text"&gt;
+                </code></pre>
+                <label class="form-label">
+                        Ejemplo
+                </label>
+                <input class="form-control" type="text">
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+
+            </section>
+            <section id="ratio" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Ratio</h3>
+                <p>
+                    El componente <code>ratio</code> permite mantener una proporción fija
+                    para elementos multimedia como imágenes o videos
+                </p>
+                <h4 class="h5 fw-bold mt-4">Clase ratio</h4>
+                <p>
+                    La clase <code>ratio</code> crea un contenedor con una proporción
+                    definida mediante clases como <code>ratio-16x9</code>
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;div class="ratio ratio-16x9"&gt;
+                        Contenido multimedia
+                    &lt;/div&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Proporciones disponibles</h4>
+                <ul>
+                    <li><code>ratio-1x1</code>: formato cuadrado.</li>
+                    <li><code>ratio-4x3</code>: formato tradicional.</li>
+                    <li><code>ratio-16x9</code>: formato panorámico.</li>
+                </ul>
+                <h4 class="h5 fw-bold mt-4">Ejemplo</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;div class="ratio ratio-16x9"&gt;
+                        &lt;img src="gato.jpg" class="w-100 h-100 object-fit-cover" alt="gato con moñito"&gt;
+                    &lt;/div&gt;
+                </code></pre>
+                <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+            </section>
+            <section id="flexbox" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Flexbox</h3>
+                <p>
+                    Bootstrap incluye clases de utilidad basadas en Flexbox que permiten
+                    controlar la distribución, alineación y dirección de los elementos
+                </p>
+                <h4 class="h5 fw-bold mt-4">Activar Flexbox</h4>
+                <p>
+                    La clase <code>d-flex</code> convierte un elemento en un contenedor
+                    flexible.
+                </p>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;div class="d-flex"&gt;
+                        Elementos
+                    &lt;/div&gt;
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Clases utilizadas</h4>
+                <ul>
+                    <li><code>justify-content-center</code>: centra horizontalmente.</li>
+                    <li><code>align-items-center</code>: centra verticalmente.</li>
+                    <li><code>flex-column</code>: organiza elementos en columna.</li>
+                </ul>
+                <p>En resumen se utiliza para centrar elementos de un contenedor</p>
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+            </section>
+            <section id="spacing" class="mb-4 p-4">
+                <h3 class="fw-bold mb-3">Espaciado</h3>
+                <p>
+                    Permiten agregar márgenes y espacios internos utilizando clases sin necesidad de escribir CSS 
+                </p>
+                <h4 class="h5 fw-bold mt-4">Estructura de las clases</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    m = margin
+                    p = padding
+                    t = top
+                    b = bottom
+                    x = horizontal
+                    y = vertical
+                </code></pre>
+                <h4 class="h5 fw-bold mt-4">Tipos</h4>
+                <ul>
+                    <li><code>mt-4</code>: margen superior</li>
+                    <li><code>mb-4</code>: margen inferior</li>
+                    <li><code>py-5</code>: padding vertical.</li>
+                    <li><code>px-3</code>: padding horizontal.</li>
+                </ul>
+                <h4 class="h5 fw-bold mt-4">Ejemplo</h4>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;div class="py-5 px-3"&gt;
+                        Contenido
+                    &lt;/div&gt;
+                </code></pre>
+                <p>Lo use para que los elementos no quedaran pegados a los margenes si no que tuvieran su propio espacio</p>
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+            </section>
+            <section id="typography" class="mb-4 p-4">
+                <h2 class="fw-bold mb-3">Tipografia</h2>
+                <p>
+                    Permiten modificar la apariencia del texto utilizando clases de Bootstrap.
+                </p>
+                <h3 class="h5 fw-bold mt-4">
+                    Clases utilizadas
+                </h3>
+                <ul>
+                    <li><code>fw-bold</code>: texto en negrita</li>
+                    <li><code>fw-semibold</code>: texto con seminegrita</li>
+                    <li><code>text-center</code>: centra el texto</li>
+                    <li><code>lead</code>: destaca un parrafo</li>
+                    <li><code>display-4</code>: crea títulos grandes</li>
+                </ul>
+                <h3 class="h5 fw-bold mt-4">
+                    Ejemplo utilizado en mi proyecto
+                </h3>
+                <pre class="bg-light p-3 rounded"><code>
+                    &lt;h1 class="display-4 fw-bold"&gt;
+                        Mis Proyectos
+                    &lt;/h1&gt;
+                </code></pre>
+                <a href="#top" class="btn btn-primary mt-3">
+                    Volver arriba
+                </a>
+            </section>
+        </section>
+        <section id="errores" class="mb-4 p-4">
+            <h2 class="fw-bold mb-3">Errores y silencios</h2>
+            <p>
+                Bootstrap puede presentar errores donde no aparece ningún mensaje
+                evidente en pantalla, estos problemas pueden diagnosticarse mediante
+                las herramientas de desarrollador del navegador (DevTools)
+            </p>
+            <!-- ERROR 1 -->
+            <h3 class="h5 fw-bold mt-4">URL del CDN mal copiada</h3>
+            <p>
+                Bootstrap puede integrarse mediante enlaces CDN si la URL está
+                escrita incorrectamente, los archivos de Bootstrap no podran cargarse
+                y las clases no tendrán efecto
+            </p>
+            <h4 class="h6 fw-bold">Sintomas:</h4>
+            <ul>
+                <li>Los botones pierden su diseño</li>
+                <li>Las tarjetas aparecen sin estilos</li>
+                <li>La página parece HTML sin Bootstrap</li>
+            </ul>
+            <h4 class="h6 fw-bold">
+                Diagnóstico en DevTools:
+            </h4>
+            <p>
+                Se revisa la pestaña <code>Network</code> para verificar si el archivo
+                de Bootstrap CSS fue cargado correctamente. Si aparece un error como
+                <code>404</code>, la URL del CDN está incorrecta.
+            </p>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;link 
+                    href="URL_CORRECTA_DE_BOOTSTRAP"
+                rel="stylesheet"&gt;
+            </code></pre>
+            <!-- ERROR 2 -->
+            <h3 class="h5 fw-bold mt-4">data-bs-target no coincide con el id</h3>
+            <p>
+                El componente navbar-toggler utiliza el atributo
+                <code>data-bs-target</code> para indicar qué elemento debe abrirse.
+                Este valor debe coincidir exactamente con el <code>id</code> del menu
+            </p>
+            <h4 class="h6 fw-bold">SIntoma:</h4>
+            <ul>
+                <li>El botón del menú móvil aparece, pero al presionarlo no abre nada.</li>
+            </ul>
+            <h4 class="h6 fw-bold">Diagnostico en DevTools:</h4>
+            <p>
+                Se revisa la pestaña <code>Elements</code> para comparar el valor de
+                <code>data-bs-target</code> con el <code>id</code> del elemento que
+                contiene el menu
+            </p>
+            <!-- ERROR 3 -->
+            <h3 class="h5 fw-bold mt-4">Bundle de Bootstrap ausente</h3>
+            <p>
+                Algunos componentes de Bootstrap necesitan javascript para funcionar.
+                El archivo <code>bootstrap.bundle.min.js</code> incluye Bootstrap
+                JavaScript y las dependencias necesarias
+            </p>
+            <h4 class="h6 fw-bold">Codigo necesario:</h4>
+            <pre class="bg-light p-3 rounded"><code>
+                &lt;script 
+                    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"&gt;
+                &lt;/script&gt;
+            </code></pre>
+            <h4 class="h6 fw-bold">Sintomas:</h4>
+            <ul>
+                <li>El navbar responsive no abre.</li>
+                <li>Componentes interactivos como modales o dropdowns no funcionan.</li>
+            </ul>
+            <h4 class="h6 fw-bold">Diagnostico en DevTools:</h4>
+            <p>
+                Se revisa la pestaña <code>Console</code> buscando errores de
+                JavaScript y la pestaña <code>Network</code> para confirmar que el
+                archivo bundle fue cargado.
+            </p>
+            <a href="#top" class="btn btn-primary mt-3">Volver arriba</a>
+        </section>
+        <p>Esta pagina incluyo documentacion acerca de bootstrap para el examen parcial y fue hecho por ana vicente :)</p>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>

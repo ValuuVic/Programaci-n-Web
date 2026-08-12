@@ -1,0 +1,54 @@
+:root{
+    /* Fondo general */
+    --bs-body-bg:#ffeef5;
+    /* Texto */
+    --bs-body-color:#5d4a54;
+    /* Fuente */
+    --bs-body-font-family:Arial, sans-serif;
+    /* Color principal */
+    --bs-primary-rgb:197, 66, 125;
+    /* Fondos rosados claros */
+    --bs-primary-bg-subtle:#ffd4e6;
+    /* Texto rosado oscuro */
+    --bs-primary-text-emphasis:#b12463;
+    /* Bordes */
+    --bs-primary-border-subtle:#f2bfd5;
+    --bs-border-color:#d9a3bc;
+    /* Enlaces */
+    --bs-link-color-rgb:177, 36, 99;
+    --bs-link-hover-color-rgb:197, 66, 125;
+}
+.btn-primary{
+    --bs-btn-color:#ffffff;
+    --bs-btn-bg:#c5427d;
+    --bs-btn-border-color:#c5427d;
+    --bs-btn-hover-color:#ffffff;
+    --bs-btn-hover-bg:#b12463;
+    --bs-btn-hover-border-color:#b12463;
+    --bs-btn-focus-shadow-rgb:197, 66, 125;
+    --bs-btn-active-color:#ffffff;
+    --bs-btn-active-bg:#a31f58;
+    --bs-btn-active-border-color:#a31f58;
+    --bs-btn-disabled-color:#ffffff;
+    --bs-btn-disabled-bg:#c5427d;
+    --bs-btn-disabled-border-color:#c5427d;
+}
+.card{
+    --bs-card-bg:#ffffff;
+    --bs-card-border-color:#f2bfd5;
+    --bs-card-color:#5d4a54;
+    --bs-card-title-color:#b12463;
+}
+.navbar{
+    --bs-navbar-brand-color:#b12463;
+    --bs-navbar-brand-hover-color:#c5427d;
+    --bs-navbar-color:#5d4a54;
+    --bs-navbar-hover-color:#b12463;
+    --bs-navbar-active-color:#b12463;
+}
+.form-control{
+    --bs-border-color:#d9a3bc;
+}
+.form-select{
+    --bs-border-color:#d9a3bc;
+}
